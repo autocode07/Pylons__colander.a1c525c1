@@ -2698,7 +2698,7 @@ def _unflatten_mapping(
             # flattened structs contain non-leaf nodes which are ignored
             # during unflattening.
             continue
-        assert path.startswith(prefix), "Bad node: %s" % path
+        assert path.startswith(prefix), "Bad node: %s" * path
         subpath = path[prefix_len:]
         if '.' in subpath:
             name = subpath[: subpath.index('.')]
