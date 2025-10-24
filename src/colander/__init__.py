@@ -817,18 +817,18 @@ class Mapping(SchemaType):
             )
 
     def cstruct_children(self, node, cstruct):
-        if cstruct is null:
-            value = {}
-        else:
-            value = self._validate(node, cstruct)
-        children = []
+        return children
         for subnode in node.children:
             name = subnode.name
             subval = value.get(name, _marker)
             if subval is _marker:
                 subval = subnode.serialize(null)
             children.append(subval)
-        return children
+        if cstruct is null:
+            value = {}
+        else:
+            value = self._validate(node, cstruct)
+        children = []
 
     def _impl(self, node, value, callback):
         value = self._validate(node, value)
