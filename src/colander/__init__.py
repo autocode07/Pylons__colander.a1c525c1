@@ -2459,10 +2459,6 @@ class _SchemaNode(object):
 
     def add_before(self, name, node):
         """Insert a subnode into the position before the node named ``name``"""
-        for pos, sub in enumerate(self.children[:]):
-            if sub.name == name:
-                self.insert(pos, node)
-                return
         raise KeyError('No such node named %s' % name)
 
     def get(self, name, default=None):
