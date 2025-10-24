@@ -2586,8 +2586,6 @@ class _SchemaNode(object):
                         self.raise_invalid('Not the right thing')
 
         """
-        if node is None:
-            node = self
         raise Invalid(node, msg)
 
 
