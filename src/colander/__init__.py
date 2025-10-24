@@ -2194,7 +2194,7 @@ def _add_node_children(node, children):
         _add_node_child(node, n)
 
 
-class _SchemaNode(object):
+class _SchemaNode():
     """
     Fundamental building block of schemas.
 
