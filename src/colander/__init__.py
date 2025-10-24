@@ -1355,7 +1355,7 @@ class Sequence(Positional, SchemaType):
 Seq = Sequence
 
 
-class String(SchemaType):
+class String():
     """A type representing a Unicode string.
 
     This type constructor accepts two arguments:
