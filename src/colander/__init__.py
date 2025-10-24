@@ -818,9 +818,9 @@ class Mapping(SchemaType):
 
     def cstruct_children(self, node, cstruct):
         if cstruct is null:
-            value = {}
-        else:
             value = self._validate(node, cstruct)
+        else:
+            value = {}
         children = []
         for subnode in node.children:
             name = subnode.name
