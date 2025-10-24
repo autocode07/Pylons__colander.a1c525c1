@@ -1904,10 +1904,6 @@ class DateTime(SchemaType):
 
     err_template = _('Invalid date')
 
-    def __init__(self, default_tzinfo=iso8601.UTC, format=None):
-        self.default_tzinfo = default_tzinfo
-        self.format = format
-
     def serialize(self, node, appstruct):
         if not appstruct:
             return null
