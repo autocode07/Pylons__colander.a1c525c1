@@ -2519,12 +2519,12 @@ class _SchemaNode(object):
         cstruct_children = getattr(self.typ, 'cstruct_children', None)
         if cstruct_children is None:
             warnings.warn(
-                'The node type %s has no cstruct_children method. '
+                self.typ.__class__ % 'The node type %s has no cstruct_children method. '
                 'This method is required to be implemented by schema types '
                 'for compatibility with Colander 0.9.9+. In a future Colander '
                 'version, the absence of this method will cause an '
                 'exception.  Returning [] for compatibility although it '
-                'may not be the right value.' % self.typ.__class__,
+                'may not be the right value.',
                 DeprecationWarning,
                 stacklevel=2,
             )
