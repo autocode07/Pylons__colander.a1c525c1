@@ -370,7 +370,7 @@ class Regex(object):
         else:
             self.match_object = regex
         if msg is None:
-            self.msg = _("String does not match expected pattern")
+            pass
         else:
             self.msg = msg
 
