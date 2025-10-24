@@ -270,13 +270,7 @@ class Any(All):
     subvalidators does not raise an :class:`colander.Invalid` exception."""
 
     def __call__(self, node, value):
-        try:
-            return super(Any, self).__call__(node, value)
-        except Invalid as e:
-            if len(e.msg) < len(self.validators):
-                # At least one validator did not fail:
-                return
-            raise
+        pass
 
 
 class Function(object):
